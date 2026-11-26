@@ -4,7 +4,7 @@ Site criado com HTML, CSS, JavaScript, JSON.
 
 Como usar:
 
-Usuário cria login básico
+Usuário vai criar um login básico
 
 Acesso as histórias postadas na plataforma, com possibilidade de interação de outros usuários.
 
